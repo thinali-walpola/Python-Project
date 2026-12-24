@@ -16,7 +16,7 @@ cat_bottom = '//\\'
 cat_bottom = '    //\\\\'
 
 space = ' '
-people_spacer = space
+people_spacer = space * 8
 
 # Family photo
 print(frame + '=' * 22 + frame)
