@@ -29,21 +29,16 @@ print(family_spacer + frame, person_arms, cat_top, person_arms, frame)
 print(family_spacer + frame, person_legs, cat_bottom, person_legs, frame)
 
 print(family_spacer + frame + space * 22 + frame)
+print(people_spacer + frame + '=============' + frame + '\n')
+
+# Family photo
 print(family_spacer + frame + '=' * 22 + frame)
-
-
-
-# People photo
-print(people_spacer + frame + '=============' + frame)
-print(people_spacer + frame, person_face, person_face, frame)
-
-print(people_spacer + frame, person_arms, person_arms, frame)
-
-print(people_spacer + frame, person_arms, person_arms, frame)
-
-print(people_spacer + frame, person_legs, person_legs, frame)
-
-print(people_spacer + frame + '=============' + frame)
+print(family_spacer + frame + space * 22 + frame)
+print(family_spacer + frame, person_face + space * 10 + person_face, frame)
+print(family_spacer + frame, person_arms, cat_top, person_arms, frame)
+print(family_spacer + frame, person_legs, cat_bottom, person_legs, frame)
+print(family_spacer + frame + space * 22 + frame)
+print(family_spacer + frame + '=' * 22 + frame + '\n')
 
 
 
