@@ -19,6 +19,8 @@ print(frame, person_legs, person_legs, frame)
 print(frame + '=============' + frame) 
 
 
+print(frame + '==========' + frame)
+print(frame + '==========' + frame)
 print(frame, cat_top, frame)
 print(frame, cat_bottom, frame)
 
