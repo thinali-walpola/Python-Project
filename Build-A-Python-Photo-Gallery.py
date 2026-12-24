@@ -15,6 +15,7 @@ cat_top = "('.')__/"
 cat_bottom = '//\\'
 cat_bottom = '    //\\\\'
 
+# Family photo
 
 # People photo
 print(frame + '=============' + frame)
