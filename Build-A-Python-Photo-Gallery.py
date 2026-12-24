@@ -18,11 +18,13 @@ cat_bottom = '    //\\\\'
 space = (' ')
 
 # Family photo
+print(frame + '=' * 22 + frame)
 print(frame + space * 22 + frame)
 print(frame, person_face + space * 10 + person_face, frame) 
 print(frame, person_arms, cat_top, person_arms, frame)
 print(frame, person_legs, cat_bottom, person_legs, frame)
 print(frame + space * 22 + frame)
+print(frame + '=' * 22 + frame)
 
 
 # People photo
