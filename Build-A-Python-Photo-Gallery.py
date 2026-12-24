@@ -8,7 +8,7 @@ person_arms = '>-|-<'
 person_legs = '_/ \_'
 frame = '||'
 
-
+print(frame + '=============')
 print(frame, person_face, person_face, frame)
 print(frame, person_arms, person_arms, frame)
 print(frame, person_legs, person_legs, frame)
