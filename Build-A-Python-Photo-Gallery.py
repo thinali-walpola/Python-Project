@@ -1,7 +1,7 @@
 
 print("---------------------------------  Welcome to the Python Photo Gallery Builder!  ----------------------------------");
 #Python program to display a photo gallery in the terminal
-print('Welcome to my Python Photo Gallery')
+print('\nWelcome to my Python Photo Gallery')
 
 person_face = '(^_^)'
 person_arms = '>-|-<'
