@@ -6,6 +6,8 @@ print('Welcome to my Python Photo Gallery')
 person_face = '(^_^)'
 person_arms = '>-|-<'
 person_legs = '_/ \_'
+frame = '||'
+
 
 print(person_face, person_face)
 print(person_arms)
