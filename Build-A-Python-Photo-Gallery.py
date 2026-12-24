@@ -29,11 +29,18 @@ print(frame + '=' * 22 + frame)
 
 
 # People photo
-print(frame + '=============' + frame)
-print(frame, person_face, person_face, frame)
-print(frame, person_arms, person_arms, frame)
-print(frame, person_legs, person_legs, frame)
-print(frame + '=============' + frame)
+print(people_spacer + frame + '=============' + frame)
+print(people_spacer + frame, person_face, person_face, frame)
+
+print(people_spacer + frame, person_arms, person_arms, frame)
+
+print(people_spacer + frame, person_arms, person_arms, frame)
+
+print(people_spacer + frame, person_legs, person_legs, frame)
+
+print(people_spacer + frame + '=============' + frame)
+
+
 
 # Cat photo
 print(frame + '==========' + frame)
