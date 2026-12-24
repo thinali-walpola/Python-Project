@@ -48,7 +48,8 @@ print(people_spacer + frame + '=============' + frame)
 
 
 # Cat photo
-print(frame + '==========' + frame)
-print(frame, cat_top, frame)
-print(frame, cat_bottom, frame)
-print(frame + '==========' + frame)
+
+print(cat_spacer + frame + '==========' + frame)
+print(cat_spacer + frame, cat_top, frame)
+print(cat_spacer + frame, cat_bottom, frame)
+print(cat_spacer + frame + '==========' + frame)
