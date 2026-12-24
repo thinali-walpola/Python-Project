@@ -20,5 +20,5 @@ print(frame + '=============' + frame)
 
 
 print(frame, cat_top, frame)
- print(frame, cat_bottom, frame)
+print(frame, cat_bottom, frame)
 
