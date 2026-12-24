@@ -4,6 +4,7 @@ print("---------------------------------  Welcome to the Python Photo Gallery Bu
 print('-' * 34)
 #Python program to display a photo gallery in the terminal
 print('\nWelcome to my Python Photo Gallery\n')
+print('-' * 34 + '\n')
 
 person_face = '(^_^)'
 person_arms = '>-|-<'
