@@ -9,7 +9,7 @@ person_legs = '_/ \_'
 frame = '||'
 
 
-print(person_face, person_face)
+print(frame, person_face, person_face, frame)
 print(person_arms)
 print(person_legs)
 print(person_arms, person_arms)
