@@ -1,5 +1,7 @@
 
 print("---------------------------------  Welcome to the Python Photo Gallery Builder!  ----------------------------------");
+
+print('-' * 34)
 #Python program to display a photo gallery in the terminal
 print('\nWelcome to my Python Photo Gallery\n')
 
