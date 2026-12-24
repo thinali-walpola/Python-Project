@@ -8,3 +8,4 @@ person_legs = '_/ \_'
 
 print(person_face)
 print(person_arms)
+print(person_legs)
