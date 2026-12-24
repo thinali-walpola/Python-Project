@@ -20,13 +20,16 @@ people_spacer = space * 8
 family_spacer = space * 4
 
 # Family photo
-print(frame + '=' * 22 + frame)
-print(frame + space * 22 + frame)
-print(frame, person_face + space * 10 + person_face, frame) 
-print(frame, person_arms, cat_top, person_arms, frame)
-print(frame, person_legs, cat_bottom, person_legs, frame)
-print(frame + space * 22 + frame)
-print(frame + '=' * 22 + frame)
+print(family_spacer + frame + '=' * 22 + frame)
+print(family_spacer + frame + space * 22 + frame)
+
+print(family_spacer + frame, person_face + space * 10 + person_face, frame)
+print(family_spacer + frame, person_arms, cat_top, person_arms, frame)
+print(family_spacer + frame, person_legs, cat_bottom, person_legs, frame)
+
+print(family_spacer + frame + space * 22 + frame)
+print(family_spacer + frame + '=' * 22 + frame)
+
 
 
 # People photo
