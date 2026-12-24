@@ -6,6 +6,6 @@ person_face = '(^_^)'
 person_arms = '>-|-<'
 person_legs = '_/ \_'
 
-print(person_face)
+print(person_face, person_face)
 print(person_arms)
 print(person_legs)
