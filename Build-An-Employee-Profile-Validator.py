@@ -14,3 +14,5 @@ print(f'Has @ symbol: {has_at}')
 
 has_com = '.com' in email
 print(f'Has .com: {has_com}')
+
+messy_name ='  sARaH dAVis  '
