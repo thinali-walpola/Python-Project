@@ -105,5 +105,5 @@ dash_count = employee_code.count('-')
 print(f'Badge is uppercase: {badge_is_upper}')
 
 
-print(f'Dot count: {dot_count}')
-print(f'Dash count: {dash_count}')
+print(f'Dots in email: {dot_count}')
+print(f'Dashes in code: {dash_count}')
