@@ -29,6 +29,9 @@ clean_email = messy_email.strip().lower()
 print(f"Cleaned email: '{clean_email}'")
 print(f"Original email: '{messy_email}'")
 
+
+
+
 name_badge = clean_name.upper()
 
-print(f"Name badge: '{name_badge}'")
+print(f"Name badge: {name_badge}")
