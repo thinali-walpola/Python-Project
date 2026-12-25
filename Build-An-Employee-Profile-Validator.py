@@ -31,6 +31,12 @@ print(f"Original email: '{messy_email}'")
 
 
 
+job_title = 'sOFTWARE ENGINEER'
+
+clean_title = job_title.capitalize()
+
+print(f'Job title: {clean_title}')
+
 
 name_badge = clean_name.upper()
 
