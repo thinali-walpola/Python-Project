@@ -37,6 +37,13 @@ clean_title = job_title.capitalize()
 
 print(f'Job title: {clean_title}')
 
+at_pos = clean_email.find('@')
+
+email_user = clean_email[:at_pos]
+
+print(f'Email: {clean_email}')
+print(f'Username: {email_user}')
+
 
 name_badge = clean_name.upper()
 
