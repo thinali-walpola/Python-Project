@@ -90,3 +90,8 @@ print(f'Clean email: {clean_email}')
 print(f'Ends with .com: {ends_with_com}')
 
 
+badge_is_upper = name_badge.isupper()
+
+print(f'Badge is uppercase: {badge_is_upper}')
+
+
