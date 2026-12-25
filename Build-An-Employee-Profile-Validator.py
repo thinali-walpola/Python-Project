@@ -62,3 +62,11 @@ print(f'Phone with dashes: {phone}')
 print(f'Phone without dashes: {phone_clean}')
 
 
+full_address = '123 Main Street, Springfield, IL'
+
+address_parts = full_address.split(', ')
+
+print(f'Address parts: {address_parts}')
+
+
+
