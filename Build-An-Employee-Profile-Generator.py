@@ -17,4 +17,4 @@ experience_years = 5
 experience_info = 'Experience: ' + str(experience_years) + ' years'
 
 print(experience_info)
-employee_card = f'Employee: {full_name}' 
+employee_card  = f'Employee: {full_name} | Age: {employee_age}'
