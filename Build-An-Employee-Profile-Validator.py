@@ -80,3 +80,4 @@ employee_code = 'EMP-2024-SD'
 starts_with_emp = employee_code.startswith('EMP')
 
 print(starts_with_emp)
+ends_with_com = clean_email.endswith('.com')
