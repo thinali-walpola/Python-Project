@@ -69,4 +69,9 @@ address_parts = full_address.split(', ')
 print(f'Address parts: {address_parts}')
 
 
+rejoined = ' | '.join(address_parts)
+
+print(f'Rejoined: {rejoined}')
+
+
 
