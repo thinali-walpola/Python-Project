@@ -48,3 +48,11 @@ print(f'Username: {email_user}')
 name_badge = clean_name.upper()
 
 print(f"Name badge: {name_badge}")
+
+
+display_name = email_user.replace('.', ' ').title()
+
+print(f'Display name: {display_name}')
+
+
+
