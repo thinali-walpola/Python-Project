@@ -18,4 +18,4 @@ def use_eggs(available_eggs , eggs_to_use):
 def use_eggs(available_eggs, eggs_to_use):
     if eggs_to_use > available_eggs:
         print('The kitchen does not have enough eggs.')
-        
+        return available_eggs
