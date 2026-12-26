@@ -14,3 +14,8 @@ def check_kitchen_stock() :
 check_kitchen_stock()
 def use_eggs(available_eggs , eggs_to_use):
     pass
+
+def use_eggs(available_eggs, eggs_to_use):
+    if eggs_to_use > available_eggs:
+        print('The kitchen does not have enough eggs.')
+        
