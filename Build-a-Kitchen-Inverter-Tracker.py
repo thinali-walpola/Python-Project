@@ -27,4 +27,4 @@ use_eggs(available_eggs, 1)
 print(available_eggs)
 
 def make_fried_egg(available_eggs) :
-    pass
+    has_enough_eggs = available_eggs >= 1
