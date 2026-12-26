@@ -25,3 +25,6 @@ def use_eggs(available_eggs, eggs_to_use):
 use_eggs(available_eggs, 1)
 
 print(available_eggs)
+
+def make_fried_egg(available_eggs) :
+    pass
