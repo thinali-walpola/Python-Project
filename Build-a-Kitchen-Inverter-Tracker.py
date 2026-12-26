@@ -17,5 +17,8 @@ def use_eggs(available_eggs , eggs_to_use):
 
 def use_eggs(available_eggs, eggs_to_use):
     if eggs_to_use > available_eggs:
-        print(f'{eggs_to_use} egg(s) used out of {available_eggs} available.')
-        return available_eggs - eggs_to_use
+        print('The kitchen does not have enough eggs.')
+        return available_eggs
+
+    print(f'{eggs_to_use} egg(s) used out of {available_eggs} available.')
+    return available_eggs - eggs_to_use
