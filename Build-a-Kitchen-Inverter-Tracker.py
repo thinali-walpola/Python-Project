@@ -10,3 +10,5 @@ def check_kitchen_stock() :
     print(f'- {available_eggs} eggs')
     print(f'- {available_flour} flour')
     print(f'- {available_sugar} sugar')
+
+check_kitchen_stock()
