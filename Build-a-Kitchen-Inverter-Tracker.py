@@ -23,3 +23,5 @@ def use_eggs(available_eggs, eggs_to_use):
     print(f'{eggs_to_use} egg(s) used out of {available_eggs} available.')
     return available_eggs - eggs_to_use
 use_eggs(available_eggs, 1)
+
+print(available_eggs)
