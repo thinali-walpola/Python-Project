@@ -6,3 +6,7 @@ available_sugar = 3
 
 def check_kitchen_stock() :
     total_items = available_eggs + available_flour + available_sugar
+    print(f'The kitchen has {total_items} total items:')
+    print(f'- {available_eggs} eggs')
+    print(f'- {available_flour} flour')
+    print(f'- {available_sugar} sugar')
