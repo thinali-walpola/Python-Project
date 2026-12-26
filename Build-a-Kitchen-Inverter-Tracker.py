@@ -12,3 +12,5 @@ def check_kitchen_stock() :
     print(f'- {available_sugar} sugar')
 
 check_kitchen_stock()
+def use_eggs(available_eggs , eggs_to_use):
+    pass
