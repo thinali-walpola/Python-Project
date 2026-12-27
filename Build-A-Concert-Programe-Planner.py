@@ -13,4 +13,8 @@ pieces.insert(3, 'Slavonic Dance No. 1')
 extra_pieces= ['Serenade for Strings', 'Cello Concerto in B Minor']
 pieces.extend(extra_pieces)
 pieces.remove('Song to the Moon')
+
+
+removed_piece = pieces.pop()
+print(f'Removed from the program: {removed_piece}')
 print(pieces)
