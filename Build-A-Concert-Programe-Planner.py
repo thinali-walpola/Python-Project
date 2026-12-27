@@ -25,4 +25,8 @@ def find_piece(piece, program):
     if piece in program:
         return f'{piece} is piece number {program.index(piece) + 1}.'
             
-find_piece('Slavonic Dance No. 8', pieces)           
+    return f'{piece} is not in the program.'
+
+
+print(find_piece('Serenade for Strings', pieces))
+print(find_piece('Stabat Mater', pieces))     
