@@ -25,3 +25,4 @@ def find_piece(piece, program):
     if piece in program:
         return f'{piece} is piece number {program.index(piece) + 1}.'
             
+find_piece('Slavonic Dance No. 8', pieces)           
