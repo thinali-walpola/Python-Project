@@ -20,3 +20,9 @@ print(f'Removed from the program: {removed_piece}')
 pieces[1] = 'Romance for Violin'
 
 print(pieces)
+
+def find_piece(pieces, program) :
+    if pieces in program :
+        for i in pieces :
+            return pieces[1]
+            
