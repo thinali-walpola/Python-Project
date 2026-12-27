@@ -44,3 +44,8 @@ print(middle)
 print(closing)
 
 
+printed_program = pieces
+pieces.append('Humoresque No. 7')
+print(printed_program)
+
+
