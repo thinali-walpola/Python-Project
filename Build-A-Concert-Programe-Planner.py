@@ -33,3 +33,7 @@ half = len(pieces) // 2
 before_intermission = pieces[0:half]
 print(f'Before intermission: {before_intermission}')
 
+
+after_intermission = pieces[half:]
+print(f'After intermission: {after_intermission}')
+
