@@ -17,4 +17,6 @@ pieces.remove('Song to the Moon')
 
 removed_piece = pieces.pop()
 print(f'Removed from the program: {removed_piece}')
+pieces[1] = 'Romance for Violin'
+
 print(pieces)
