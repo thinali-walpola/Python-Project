@@ -10,3 +10,10 @@ releases = (
     (1, 9, 2),
     (2, 2, 1)
 )
+
+
+def check_for_update(installed, releases) :
+    sorted_releases = sorted(releases)
+
+    print(sorted_releases)
+
