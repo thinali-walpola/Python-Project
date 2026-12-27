@@ -28,5 +28,8 @@ def find_piece(piece, program):
     return f'{piece} is not in the program.'
 
 
-print(find_piece('Serenade for Strings', pieces))
-print(find_piece('Stabat Mater', pieces))     
+
+half = len(pieces) // 2
+before_intermission = pieces[0:half]
+print(f'Before intermission: {before_intermission}')
+
