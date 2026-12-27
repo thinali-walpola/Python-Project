@@ -5,4 +5,7 @@ print(f'Opening piece: {pieces[0]}')
 print(f'Closing piece: {pieces[-1]}')
 
 print(f'Number of pieces: {len(pieces)}')
+
+print(pieces)
 pieces.append('Slavonic Dance No. 8')
+print(pieces)
