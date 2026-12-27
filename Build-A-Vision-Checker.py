@@ -16,4 +16,4 @@ def check_for_update(installed, releases) :
     sorted_releases = sorted(releases)
 
     print(sorted_releases)
-
+check_for_update((3,0,0), releases)
