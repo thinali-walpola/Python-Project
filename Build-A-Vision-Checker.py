@@ -6,10 +6,14 @@ releases = (
 )
 
 def check_for_update(installed, releases):
-    tuple(sorted(releases, reverse=True))
+    sorted_releases = sorted(releases, reverse=True)
     latest = sorted_releases[0]
+
     if installed not in releases:
         return ('not a known release', latest)
-        
 
-check_for_update((3, 0, 0), releases)
+
+status, latest_version = check_for_update((3, 0, 0), releases)
+
+print('Status:', status)
+print('Latest version:', latest_version)
