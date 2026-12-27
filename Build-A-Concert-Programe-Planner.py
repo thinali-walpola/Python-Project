@@ -21,8 +21,7 @@ pieces[1] = 'Romance for Violin'
 
 print(pieces)
 
-def find_piece(pieces, program) :
-    if pieces in program :
-        for i in pieces :
-            return pieces[1]
+def find_piece(piece, program):
+    if piece in program:
+        return f'{piece} is piece number {program.index(piece) + 1}.'
             
