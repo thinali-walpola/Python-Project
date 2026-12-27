@@ -37,3 +37,10 @@ print(f'Before intermission: {before_intermission}')
 after_intermission = pieces[half:]
 print(f'After intermission: {after_intermission}')
 
+opening, *middle, closing = pieces
+
+print(opening)
+print(middle)
+print(closing)
+
+
