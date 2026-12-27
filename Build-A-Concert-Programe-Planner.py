@@ -9,4 +9,7 @@ print(f'Number of pieces: {len(pieces)}')
 print(pieces)
 pieces.append('Slavonic Dance No. 8')
 pieces.insert(3, 'Slavonic Dance No. 1')
+
+extra_pieces= ['Serenade for Strings', 'Cello Concerto in B']
+pieces.extend(extra_pieces)
 print(pieces)
