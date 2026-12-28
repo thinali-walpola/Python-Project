@@ -49,7 +49,9 @@ def release_version(releases, release_type, base_version=None):
     elif release_type == 'patch':
         new_version = (major, minor, patch + 1)
 
-
+    else:
+        print(f'{release_type} is not a valid release type')
+        return releases
 
 
 
