@@ -53,7 +53,9 @@ def release_version(releases, release_type, base_version=None):
         print(f'{release_type} is not a valid release type')
         return releases
 
-
+    if new_version in releases:
+        print(f'{new_version} has already been released')
+        return releases
 
 status, latest_version = check_for_update((2, 1, 0), releases)
 print(f'Status: {status}')
