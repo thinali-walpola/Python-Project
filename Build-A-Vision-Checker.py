@@ -63,6 +63,9 @@ status, latest_version = check_for_update((2, 1, 0), releases)
 print(f'Status: {status}')
 print(f'Latest version: {latest_version}')
 
+
+releases = release_version(releases, 'minor')
+
 status, latest_version = check_for_update((2, 2, 1), releases)
 
 print(f'Status: {status}')
