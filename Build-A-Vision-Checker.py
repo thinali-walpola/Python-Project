@@ -70,3 +70,13 @@ status, latest_version = check_for_update((2, 2, 1), releases)
 
 print(f'Status: {status}')
 print(f'Latest version: {latest_version}')
+
+releases = release_version(releases, 'patch', (1, 9, 2))
+
+status, latest_version = check_for_update((1, 9, 2), releases)
+
+print(f'Status: {status}')
+print(f'Latest version: {latest_version}')
+
+
+
