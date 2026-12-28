@@ -56,6 +56,8 @@ def release_version(releases, release_type, base_version=None):
     if new_version in releases:
         print(f'{new_version} has already been released')
         return releases
+    return releases + (new_version,)
+
 
 status, latest_version = check_for_update((2, 1, 0), releases)
 print(f'Status: {status}')
