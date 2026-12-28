@@ -34,6 +34,9 @@ def check_for_update(installed, releases):
 def release_version(releases, release_type, base_version=None):
     if base_version is None:
         base_version = sorted(releases, reverse=True)[0]
+    elif base_version not in releases:
+        print(f'{base_version} is not a known release')
+        return releases
 
 
 status, latest_version = check_for_update((2, 1, 0), releases)
