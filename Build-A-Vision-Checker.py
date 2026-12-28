@@ -83,5 +83,5 @@ releases = release_version(releases, 'patch', (3, 0, 0))
 releases = release_version(releases, 'beta')
 
 
-
+releases = release_version(releases, 'minor', (2, 2, 0))
 
