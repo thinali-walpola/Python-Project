@@ -16,6 +16,9 @@ def check_for_update(installed, releases):
     if installed == latest:
         return 'up to date', latest
 
+    if installed[0] < latest[0]:
+        update_type = 'major update'
+
 
 status, latest_version = check_for_update((2, 2, 1), releases)
 print(f'Status: {status}')
