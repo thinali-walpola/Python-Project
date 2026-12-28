@@ -44,6 +44,10 @@ def release_version(releases, release_type, base_version=None):
 
     if release_type == 'major':
         new_version = (major + 1, 0, 0)
+    elif release_type == 'minor':
+        new_version = (major, minor + 1, 0)
+    elif release_type == 'patch':
+        new_version = (major, minor, patch + 1)
 
 
 
