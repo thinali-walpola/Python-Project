@@ -31,6 +31,10 @@ def check_for_update(installed, releases):
 
     return f'{update_type} available, releases behind: {releases_behind}', latest
 
+def release_version(releases, release_type, base_version=None):
+    if base_version is None:
+        base_version = sorted(releases, reverse=True)[0]
+
 
 status, latest_version = check_for_update((2, 1, 0), releases)
 print(f'Status: {status}')
