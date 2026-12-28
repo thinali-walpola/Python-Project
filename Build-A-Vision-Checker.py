@@ -31,12 +31,22 @@ def check_for_update(installed, releases):
 
     return f'{update_type} available, releases behind: {releases_behind}', latest
 
+
+
 def release_version(releases, release_type, base_version=None):
     if base_version is None:
         base_version = sorted(releases, reverse=True)[0]
     elif base_version not in releases:
         print(f'{base_version} is not a known release')
         return releases
+
+    major, minor, patch = base_version
+
+    if release_type == 'major':
+        new_version = (major + 1, 0, 0)
+
+
+
 
 
 status, latest_version = check_for_update((2, 1, 0), releases)
