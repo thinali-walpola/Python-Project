@@ -24,7 +24,9 @@ def check_for_update(installed, releases):
 
     else:
         update_type = 'patch update'
-        
+    releases_behind = sorted_releases.index(installed)
+
+
 status, latest_version = check_for_update((2, 2, 1), releases)
 print(f'Status: {status}')
 print(f'Latest version: {latest_version}')
