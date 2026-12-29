@@ -19,3 +19,7 @@ else:
 is_member = True
 is_weekend = False
 discount = 0
+
+if is_member = True:
+    discount = 3
+    print('User qualifies for membership discount')
