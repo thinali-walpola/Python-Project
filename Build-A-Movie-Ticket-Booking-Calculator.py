@@ -16,7 +16,7 @@ if age >= 21:
 else:
     print('User is not eligible for Evening shows')
 
-is_member = True
+is_member = False
 is_weekend = False
 discount = 0
 
