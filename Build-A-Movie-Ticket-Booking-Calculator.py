@@ -37,3 +37,9 @@ else :
    
 print(f'Extra charges: {extra_charges:.2f}')
 
+if age >= 21:
+    print('Ticket booking condition satisfied')
+else:
+    print('Ticket booking failed due to restrictions')
+
+
