@@ -32,3 +32,7 @@ if show_time == 'Evening':
     extra_charges = 2
     print('Extra charges will be applied')
 
+else :
+    print('No extra charges will be applied')
+   
+print(f'Extra charges: {extra_charges:.2f}')
