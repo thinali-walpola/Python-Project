@@ -27,3 +27,8 @@ else:
     print('User does not qualify for membership discount')
 print(f'Discount: {discount:.2f}')
 
+extra_charges = 0 
+if show_time == 'Evening':
+    extra_charges = 2
+    print('Extra charges will be applied')
+
