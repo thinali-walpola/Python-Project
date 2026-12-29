@@ -16,3 +16,6 @@ print(f'Tip amount: {tip :.2f}')
 
 running_total += tip 
 print(f'Total with tip: {running_total:.2f}')
+
+final_bill = running_total /num_of_friends
+print(f'Bill per person: {final_bill:.2f}')
