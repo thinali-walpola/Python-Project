@@ -28,7 +28,7 @@ else:
 print(f'Discount: {discount:.2f}')
 
 extra_charges = 0 
-if show_time == 'Evening':
+if show_time == 'Evening' or is_weekend:
     extra_charges = 2
     print('Extra charges will be applied')
 
@@ -36,3 +36,4 @@ else :
     print('No extra charges will be applied')
    
 print(f'Extra charges: {extra_charges:.2f}')
+
