@@ -10,3 +10,4 @@ desserts = 39.39
 drinks = 64.11
 
 running_total += appetizers + main_courses + desserts + drinks
+print(f'Total bill so far: {running_total}')
