@@ -13,3 +13,6 @@ running_total += appetizers + main_courses + desserts + drinks
 print(f'Total bill so far: {running_total:.2f}')
 tip = running_total * 0.25
 print(f'Tip amount: {tip :.2f}')
+
+running_total += tip 
+print(f'Total with tip: {running_total:.2f}')
