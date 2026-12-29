@@ -23,3 +23,7 @@ discount = 0
 if is_member:
     discount = 3
     print('User qualifies for membership discount')
+else:
+    print('User does not qualify for membership discount')
+print(f'Discount: {discount:.2f}')
+
