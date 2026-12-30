@@ -1,3 +1,3 @@
 print('----------------------------   Build an Apply Discount Function  ------------------------------------')
 
-def apply_discount() :
+def apply_discount(price,discount) :
