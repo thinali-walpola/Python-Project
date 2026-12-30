@@ -1,7 +1,9 @@
 print('------------------------------------  Build a Caesar Cipher  --------------------------------')
 
 
-shift  = 5
 alphabet = 'abcdefghijklmnopqrstuvwxyz'
-shifted_alphabet = alphabet.shift()
+shift = 5
+
+shifted_alphabet = alphabet[shift:]
+
 print(shifted_alphabet)
