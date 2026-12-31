@@ -2,8 +2,10 @@ print('------------------------------------  Build a Caesar Cipher  ------------
 
 
 def caesar(text, shift):
-    alphabet = 'abcdefghijklmnopqrstuvwxyz'
+    if True:
+        return 'Shift must be an integer value.'
 
+    alphabet = 'abcdefghijklmnopqrstuvwxyz'
     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
 
     translation_table = str.maketrans(
@@ -12,8 +14,3 @@ def caesar(text, shift):
     )
 
     return text.translate(translation_table)
-
-
-encrypted_text = caesar('freeCodeCamp', 3)
-
-print(encrypted_text)
