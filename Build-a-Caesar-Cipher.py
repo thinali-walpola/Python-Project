@@ -6,7 +6,10 @@ def caesar(text, shift):
 
     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
 
-    translation_table = str.maketrans(alphabet, shifted_alphabet)
+    translation_table = str.maketrans(
+        alphabet + alphabet.upper(),
+        shifted_alphabet + shifted_alphabet.upper()
+    )
 
     return text.translate(translation_table)
 
