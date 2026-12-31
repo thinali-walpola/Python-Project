@@ -8,6 +8,4 @@ shifted_alphabet = alphabet[shift:] + alphabet[:shift]
 
 translation_table = str.maketrans(alphabet, shifted_alphabet)
 
-print(translation_table)
-
 
