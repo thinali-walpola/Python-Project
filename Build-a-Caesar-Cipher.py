@@ -2,7 +2,7 @@ print('------------------------------------  Build a Caesar Cipher  ------------
 
 
 def caesar(text, shift):
-    if not isinstance(shift, int):
+    if isinstance(shift, int):
         return 'Shift must be an integer value.'
 
     alphabet = 'abcdefghijklmnopqrstuvwxyz'
