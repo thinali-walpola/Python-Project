@@ -9,3 +9,4 @@ shifted_alphabet = alphabet[shift:] + alphabet[:shift]
 translation_table = str.maketrans(alphabet, shifted_alphabet)
 text = 'hello world'
 
+encrypted_text = text.translate(translation_table)
