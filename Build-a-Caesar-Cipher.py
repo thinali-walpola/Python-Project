@@ -11,3 +11,4 @@ def caesar(text, shift):
     encrypted_text = text.translate(translation_table)
 
     print(encrypted_text)
+encrypted_text = caesar('freeCodeCamp', 3)
