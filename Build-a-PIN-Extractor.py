@@ -1,7 +1,15 @@
 print('---------------------------------  Build a PIN Extractor  --------------------------------')
 
 
-def pin_extractor(poem) :
+
+
+def pin_extractor(poem):
     secret_code = ''
 
-Stars and the moon\nshine in the sky\nwhite and bright\nuntil the end of the night
+
+poem = '''Stars and the moon
+shine in the sky
+white and bright
+until the end of the night'''
+
+pin_extractor(poem)
