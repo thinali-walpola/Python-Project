@@ -1,7 +1,8 @@
 print('------------------------------------  Build a Caesar Cipher  --------------------------------')
 
 
-def caesar(text, shift):
+
+def caesar(text, shift, encrypt=True):
 
     if not isinstance(shift, int) or isinstance(shift, bool):
         return 'Shift must be an integer value.'
@@ -10,6 +11,9 @@ def caesar(text, shift):
         return 'Shift must be an integer between 1 and 25.'
 
     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+    
+    
+    
     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
     translation_table = str.maketrans(alphabet + alphabet.upper(), shifted_alphabet + shifted_alphabet.upper())
     return text.translate(translation_table)
