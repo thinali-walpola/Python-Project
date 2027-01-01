@@ -5,6 +5,7 @@ print('---------------------------------  Build a PIN Extractor  ---------------
 
 def pin_extractor(poem):
     secret_code = ''
+    lines = poem.split('\n')
 
 
 poem = '''Stars and the moon
